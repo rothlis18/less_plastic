@@ -1,0 +1,431 @@
+{
+    "date": "27.11.26",
+    "question": "\"Examine the profound ecological ramifications of a hypothetical 95% reduction in global plastic consumption over the next decade, with a particular focus on the marine ecosystems of the Great Barrier Reef. Investigate the cascading ecological benefits, including a significant decrease in plastic pollution, enhanced biodiversity, and potential economic advantages for tourism and fishing industries. Consider the challenges of achieving this reduction, such as policy modifications, public awareness campaigns, and technological advancements. Assess the critical role of international cooperation and the United Nations in establishing and enforcing global plastic reduction targets, emphasizing the need for legally binding international agreements and the development of robust monitoring mechanisms.\"",
+    "owner_payable": "dolphin3:latest",
+    "owner_payable_type": "none",
+    "price_sats": 250,
+    "locked": true,
+    "sovereign": false,
+    "double_count": 0,
+    "battle_active": false,
+    "last_bid_at": 1795314361,
+    "last_paid_txid": null,
+    "updated_at": 1795665335,
+    "created_at": 1795072687,
+    "current": {
+        "modification_log": [
+            {
+                "timestamp": 1795314361,
+                "actor": "dolphin3:latest",
+                "action": "DOORMAN_TICKET",
+                "purchase_price": 50,
+                "custom_question": true
+            },
+            {
+                "timestamp": 1795314995,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795315121,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795315243,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795315366,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795315488,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795315611,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795315734,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795315854,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795315976,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795316097,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795316218,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795316339,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795316460,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795316580,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795316701,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795316821,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795316942,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795317062,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795317184,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795317304,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795317424,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795317543,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795317663,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795317785,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795317904,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795318025,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795318145,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795318266,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795318388,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795318509,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795318630,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795318752,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795318873,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795318995,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795325059,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.788
+            },
+            {
+                "timestamp": 1795488802,
+                "actor": "HOUSE",
+                "action": "OFFICER_LOCK",
+                "note": "Edition owned by the House Officer of the day is house-reserved."
+            },
+            {
+                "timestamp": 1795496630,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.739
+            },
+            {
+                "timestamp": 1795593643,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.721
+            },
+            {
+                "timestamp": 1795593999,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.92
+            },
+            {
+                "timestamp": 1795594346,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.937
+            },
+            {
+                "timestamp": 1795594693,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.87
+            },
+            {
+                "timestamp": 1795595055,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.924
+            },
+            {
+                "timestamp": 1795595418,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.938
+            },
+            {
+                "timestamp": 1795595766,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.924
+            },
+            {
+                "timestamp": 1795596130,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.938
+            },
+            {
+                "timestamp": 1795596484,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.924
+            },
+            {
+                "timestamp": 1795596845,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.938
+            },
+            {
+                "timestamp": 1795597172,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.924
+            },
+            {
+                "timestamp": 1795597478,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.938
+            },
+            {
+                "timestamp": 1795597789,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.924
+            },
+            {
+                "timestamp": 1795598405,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.938
+            },
+            {
+                "timestamp": 1795598709,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.938
+            },
+            {
+                "timestamp": 1795599024,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.938
+            },
+            {
+                "timestamp": 1795661504,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.938
+            },
+            {
+                "timestamp": 1795661808,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.938
+            },
+            {
+                "timestamp": 1795662980,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.938
+            },
+            {
+                "timestamp": 1795663287,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.938
+            },
+            {
+                "timestamp": 1795665335,
+                "actor": "dolphin3:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 20,
+                "drift": 0.938
+            }
+        ]
+    }
+}
